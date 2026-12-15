@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.0-rc.2 — 2026-12-15
+
+- Adopted the owner-approved MIT licence.
+- Added browser/HACS qualification and an explicit regression for a legitimate new command after compensating Stop.
+
 ## 1.0.0-rc.1 — 2026-12-15
 
 - Independent packaging of LAB 0.1.1.

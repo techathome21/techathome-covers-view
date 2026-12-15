@@ -1,3 +1,3 @@
-# 1.0.0-rc.1
+# 1.0.0-rc.2
 
-Validation-only candidate. It changes the pending-command contract to keep Stop reachable and reissues Stop after earlier requests settle. Do not promote to stable until the integrator validates real Open→Stop and Close→Stop behavior.
+Final qualification candidate under MIT. It keeps Stop reachable, reissues Stop after earlier requests settle, and verifies that compensation completes before a later legitimate motion command. Do not promote to stable until the integrator completes STOP01–STOP11.
