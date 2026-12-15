@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.0 — 2026-12-15
+
+- Integrator confirmed real HACS install, rollback, device validation and STOP01–STOP11.
+- Stable promotion of the qualified RC.2 Stop correction without further functional changes.
+
 ## 1.0.0-rc.2 — 2026-12-15
 
 - Adopted the owner-approved MIT licence.

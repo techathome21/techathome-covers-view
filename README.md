@@ -2,7 +2,7 @@
 
 ![Tech@Home](assets/logo.png)
 
-**Release candidate / Candidato a release:** `1.0.0-rc.2` — requires integrator validation.
+**Stable release / Release estável:** `1.0.0`
 
 Vista Quiet Luxury para todos os estores elegíveis, descobertos pela label nativa `Cover` e agrupados por piso e divisão. Preserva `custom:techathome-covers-view`.
 
@@ -15,7 +15,7 @@ Vista Quiet Luxury para todos os estores elegíveis, descobertos pela label nati
 
 ## Instalação / Installation
 
-Adicionar `https://github.com/techathome21/techathome-covers-view` ao HACS como repositório personalizado **Dashboard**, instalar a release candidate e recarregar o frontend. Manualmente, copiar o JS para `/config/www/` e criar um recurso `module` em `/local/techathome-covers-view.js`.
+Adicionar `https://github.com/techathome21/techathome-covers-view` ao HACS como repositório personalizado **Dashboard**, instalar a release estável e recarregar o frontend. Manualmente, copiar o JS para `/config/www/` e criar um recurso `module` em `/local/techathome-covers-view.js`.
 
 ```yaml
 type: custom:techathome-covers-view
@@ -31,7 +31,7 @@ Guardar YAML e versão anterior. Validar Open→Stop e Close→Stop em equipamen
 
 ## Validação e limitações / Validation and limitations
 
-LAB 0.1.1 foi aceite em 2026-12-15, incluindo conta não administradora, mas bloqueava Stop durante pedidos pendentes. A correção RC é funcionalmente diferente e ainda não tem validação física. Testes automatizados usam mocks; não acionam equipamentos. HACS real e matriz de dispositivos estão pendentes.
+LAB 0.1.1 bloqueava Stop durante pedidos pendentes. A correção foi validada pelo integrador em 2026-12-15 através de STOP01–STOP11, incluindo utilizador não administrador, novo comando após Stop e ausência de interferência do Stop compensatório. Testes automatizados continuam a usar mocks e não acionam equipamentos.
 
 Related: [Home Card](https://github.com/techathome21/techathome-home-card), [classic Room Card](https://github.com/techathome21/techathome-room-card), Adaptive Room View and Lighting View.
 
