@@ -1,5 +1,7 @@
 # Tech@Home Covers View
 
+![Tech@Home](assets/logo.png)
+
 **Release candidate / Candidato a release:** `1.0.0-rc.1` — requires integrator validation.
 
 Vista Quiet Luxury para todos os estores elegíveis, descobertos pela label nativa `Cover` e agrupados por piso e divisão. Preserva `custom:techathome-covers-view`.
