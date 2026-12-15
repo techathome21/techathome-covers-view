@@ -2,7 +2,7 @@
 
 ![Tech@Home](assets/logo.png)
 
-**Release candidate / Candidato a release:** `1.0.0-rc.1` — requires integrator validation.
+**Release candidate / Candidato a release:** `1.0.0-rc.2` — requires integrator validation.
 
 Vista Quiet Luxury para todos os estores elegíveis, descobertos pela label nativa `Cover` e agrupados por piso e divisão. Preserva `custom:techathome-covers-view`.
 
@@ -31,10 +31,12 @@ Guardar YAML e versão anterior. Validar Open→Stop e Close→Stop em equipamen
 
 ## Validação e limitações / Validation and limitations
 
-LAB 0.1.1 foi aceite em 2026-12-15, incluindo conta não administradora, mas bloqueava Stop durante pedidos pendentes. A correção RC é funcionalmente diferente e ainda não tem validação física. Testes automatizados usam mocks; não acionam equipamentos. Browser/Playwright, HACS real e matriz de dispositivos estão pendentes. A licença herdada não é OSI.
+LAB 0.1.1 foi aceite em 2026-12-15, incluindo conta não administradora, mas bloqueava Stop durante pedidos pendentes. A correção RC é funcionalmente diferente e ainda não tem validação física. Testes automatizados usam mocks; não acionam equipamentos. HACS real e matriz de dispositivos estão pendentes.
 
 Related: [Home Card](https://github.com/techathome21/techathome-home-card), [classic Room Card](https://github.com/techathome21/techathome-room-card), Adaptive Room View and Lighting View.
 
 ## Licença / License
 
-Ver [LICENSE](LICENSE).
+MIT — ver [LICENSE](LICENSE). SPDX-License-Identifier: `MIT`.
+
+Physical validation: [STOP01–STOP11 LAB checklist](docs/COVERS_STOP_LAB_CHECKLIST.md).
